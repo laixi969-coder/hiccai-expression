@@ -1,0 +1,4 @@
+interface:
+  display_name: "hiccai-expression · 定位与表达"
+  short_description: "把真实改选理由写成一句定位，落到产品交付、购买前的渠道样稿和验证行动"
+  default_prompt: "用 $hiccai-expression 从我的业务材料中提炼一个定位概念，写出顾客购买前会看到的那句话和可核对的证据，说明产品、渠道各改什么，以及什么情况要撤回。"
